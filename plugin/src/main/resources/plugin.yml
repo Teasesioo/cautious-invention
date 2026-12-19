@@ -1,0 +1,8 @@
+name: BloodstoneDrinks
+version: 1.0.0
+main: ua.bloodstone.drinks.BloodstoneDrinks
+api-version: '1.21.11'
+commands:
+  drinks:
+    description: Открыть меню напитков
+    usage: /drinks
